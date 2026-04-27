@@ -1,0 +1,75 @@
+body {
+    background-color:black;
+    color: black;
+    margin: none;
+    font-family: 'Karla', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    height: auto;
+}
+
+#container {
+    /* display: flex;
+    /* justify-content: space-around;
+    align-items: center; */
+    margin: 100px;
+    width: 600px;
+    height: 400px;
+    background-color: #D1FAE5;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    padding-left: 50px;
+    padding-right: 50px;
+    align-items: center;
+}
+
+.black {
+    color: black;
+}
+.green {
+    color: #059669;
+}
+.gray {
+    color: #6B7280;
+}
+
+button {
+    padding-top: 13px;
+    padding-bottom: 13px;
+    padding-right: 18px;
+    padding-left: 18px;
+    border-radius: 6px;
+    background: #059669;
+    color: white;
+    align-self: center;
+    border: none;
+    margin-bottom: 30px;
+}
+
+.solid {
+    background-color: #767676;
+    border-top: 3px solid #767676;
+    border-bottom:none;
+    border-right:none;
+    border-left:none;
+}
+
+.pass-contain {
+    width: 180px;
+    height: 30px;
+    background: #273549;
+    border-radius: 3px;
+    color: #5DEF92;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.password {
+    display: flex;
+    justify-content:space-between;
+    margin-top: 20px;
+}
